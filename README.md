@@ -16,7 +16,7 @@
 - 🧠 **Technical Focus**: React, ASP.NET Core, REST APIs, MySQL, PostgreSQL, and modern JavaScript practices
 - 🤝 **Team Player**: Proven experience in Agile teams, cross-functional collaboration, code reviews, and continuous improvement
 - 🎯 **Career Goal**: Grow as a well-rounded software engineer and contribute to impactful, production-grade products
-- ⚡ **Fun Fact**: An extroverted social butterfly 🦋 who switches to deep focus mode when it’s time to build 🧠
+- ⚡ **Fun Fact**: Talkative in standups, silent when the debugger is open.
 
 ---
 
